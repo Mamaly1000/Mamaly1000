@@ -56,6 +56,19 @@
 
 ###
 
+<h2 align="left">Pinned Projects 📌</h2>
+
+| Project | Condition | Stack | Deployment | Database |
+| :--- | :--- | :--- | :--- | :--- |
+| **[twitter-clone](https://github.com/Mamaly1000/twitter-clone)** | Complete · Recently maintained (Jan 2026) | Next.js 14, TypeScript, NextAuth, Tailwind CSS, Zustand, SWR, Cloudinary / UploadThing | [Vercel](https://social-app-clone-eta.vercel.app) (Live) | MongoDB (Prisma) |
+| **[Airbnb-clone](https://github.com/Mamaly1000/Airbnb-clone)** | Complete · Stable | Next.js 14, TypeScript, NextAuth, Tailwind CSS, Zustand, Leaflet, Cloudinary | [Vercel](https://rent-clone-omega-pied.vercel.app/) (Live) | MongoDB (Prisma) |
+| **[Taskify](https://github.com/Mamaly1000/Taskify)** | Feature-complete · Deployment needs check | Next.js 14, TypeScript, Clerk, Tailwind CSS, shadcn/ui, TanStack Query, Zustand, DnD | [Vercel](https://tr-ta-todo-gules-delta.vercel.app) (HTTP 500) | MongoDB (Prisma) |
+| **[discord-clone](https://github.com/Mamaly1000/discord-clone)** | Feature-complete · Host offline | Next.js 14, TypeScript, Clerk, Socket.IO, LiveKit, TanStack Query, shadcn/ui, UploadThing | [Railway](https://discord-clone-production-fe9b.up.railway.app/) (Offline / 404) | MongoDB (Prisma) |
+| **[e-commerce-shop](https://github.com/Mamaly1000/e-commerce-shop)** | Complete storefront · Relies on Admin API | Next.js 14, TypeScript, Tailwind CSS, Zustand, Headless UI, Radix UI | [Vercel](https://e-commerce-shop-rust-zeta.vercel.app) (Live) | None (consumes `e-commerce-admin` API) |
+| **[e-commerce-admin](https://github.com/Mamaly1000/e-commerce-admin)** | Feature-complete · Deployment needs check | Next.js 14, TypeScript, Clerk, Stripe, Tailwind CSS, shadcn/ui, Recharts, Cloudinary | [Vercel](https://e-commerce-admin-beige.vercel.app) (HTTP 500) | MongoDB (Prisma) |
+
+###
+
 <h2 align="left">Let's Get in Touch 😁</h2>
 
 ###
