@@ -1,22 +1,26 @@
 <div align="center">
-  <img width="100%" height="400" src="https://raw.githubusercontent.com/Mamaly1000/Mamaly1000/refs/heads/main/5065781.webp"  />
+  <img width="100%" height="400" src="https://raw.githubusercontent.com/Mamaly1000/Mamaly1000/refs/heads/main/5065781.webp" alt="Profile banner" />
 </div>
 
 ###
 
-<h1 align="left">Hello, I'm Mohammad Azizi</h1>
+<h1 align="left">Hello, I'm Mohammad Azizi 👋</h1>
 
 ###
 
-<p align="left">Hello, I'm Mohammad Azizi, a dedicated front-end developer from Iran with a passion for creating exceptional web experiences. With a strong focus on React, Next.js, JavaScript, and TypeScript, I have successfully delivered numerous projects that showcase my expertise in building dynamic and responsive user interfaces. My preferred stack for React applications is Vite-React-TS, while for Next.js applications, I favor Next.js-TS (app & pages directory). I am committed to staying updated with the latest industry trends and technologies to ensure that my work is always at the forefront of innovation. I look forward to contributing to and collaborating on exciting projects within the development community.</p>
+<p align="left">
+  I'm a front-end &amp; full-stack web developer from Iran focused on building fast, responsive, and user-friendly applications with <strong>React</strong>, <strong>Next.js</strong>, <strong>TypeScript</strong>, and <strong>JavaScript</strong>. My go-to stacks are <strong>Vite + React + TypeScript</strong> for SPAs and <strong>Next.js (App &amp; Pages Router) + TypeScript</strong> for full-stack web apps, alongside tools like Tailwind CSS, MongoDB, Prisma/Drizzle, and Socket.IO.
+</p>
 
 ###
 
-<h2 align="left">learning goals and future aspirations 📖</h2>
+<h2 align="left">What I'm Learning &amp; Exploring 📖</h2>
 
 ###
 
-<p align="left">I am eager to expand my expertise by delving into Vue.js to broaden my front-end development skills. Additionally, I have ambitions to venture into backend development with Node.js, with the ultimate goal of becoming a proficient full-stack developer. I am excited about the prospect of creating end-to-end solutions and contributing to the full spectrum of web application development.</p>
+<p align="left">
+  I'm expanding beyond web front-end by diving deeper into backend engineering with <strong>Node.js</strong> and cross-platform mobile development with <strong>React Native</strong>—aiming to build complete, end-to-end products across web, server, and mobile.
+</p>
 
 ###
 
@@ -25,52 +29,46 @@
 ###
 
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/reactnative/reactnative-original.svg" height="40" alt="React Native" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="40" alt="redux logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="Next.js" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" height="40" alt="graphql logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="40" alt="Tailwind CSS" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="40" alt="Redux" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="MongoDB" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" height="40" alt="Prisma" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" height="40" alt="materialui logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="40" alt="sass logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="40" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original-wordmark.svg" height="40" alt="webpack logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
 </div>
 
 ###
 
-<h2 align="left">lets get in touch  😁</h2>
+<h2 align="left">Let's Get in Touch 😁</h2>
 
 ###
 
 <div align="left">
-  <a href="mohammadmehdi.aziz.10@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
+  <a href="mailto:mohammadmehdi.aziz.10@gmail.com" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Gmail" />
   </a>
   <a href="https://x.com/mamaly100" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="X (Twitter)" />
   </a>
   <a href="https://t.me/mamaly1000" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="52" height="40" alt="telegram logo"  />
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="52" height="40" alt="Telegram" />
   </a>
 </div>
 
